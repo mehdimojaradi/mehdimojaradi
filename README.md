@@ -1,17 +1,20 @@
 <div align="center">
   <h1>Hi there, I'm Mehdi 👋</h1>
-  <h3>Software Engineer • Staff/Principal SDET • QA Architect • AI/LLM Evaluation Engineer</h3>
-  <p><em>Building resilient software systems and trustworthy AI through automated verification.</em></p>
+  <h3>Co-Founder & Tech Advisor @ TeleWeCure • Staff/Principal SDET • AI/LLM Evaluation Engineer</h3>
+  <p><em>Building resilient software systems, trustworthy clinical AI, and accessible digital health solutions.</em></p>
 
   <p>
+    <a href="https://telewecure.com/" target="_blank">
+      <img src="https://img.shields.io/badge/TeleWeCure-00A896?style=for-the-badge&logo=heart-pulse&logoColor=white" alt="TeleWeCure" />
+    </a>
     <a href="https://www.linkedin.com/in/mehdimojaradi/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://github.com/mehdimojaradi" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <!-- Replace with your actual portfolio/company website or email -->
-    <a href="mailto:m.mojaradi@gmailc.com">
+    <!-- Replace with your actual email -->
+    <a href="mailto:m.mojaradi@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -19,13 +22,23 @@
 
 ---
 
+### 🚀 Currently Building: [TeleWeCure](https://telewecure.com/)
+
+As **Co-Founder & Tech Advisor**, I am leading the technical architecture, AI engineering, and go-to-market readiness for **[TeleWeCure](https://telewecure.com/)**—an AI-assisted telerehabilitation platform bringing personalized, clinician-guided physical therapy directly into patients' homes.
+
+- 🏥 **The Mission:** Empowering patients living with physical disabilities or chronic pain (including stroke, brain injury, and MS recovery) to access continuous, affordable rehabilitation care from home.
+- 🤖 **AI Care Companion (*Dana*):** Architecting conversational AI workflows and clinical guardrails for **Dana**, providing regular check-ins, personalized exercise guidance, and continuous patient support alongside licensed therapists.
+- 🛡️ **Safety & Quality First:** Enforcing strict LLM evaluation pipelines, hallucination prevention, and resilient health-data architecture under **NeurAIzon Sağlık Teknolojileri A.Ş.**
+
+---
+
 ### 👨‍💻 About Me
 
-I am a Software Engineer, Quality Engineering Leader and AI Evaluation Specialist with **18+ years of experience** spanning software development, test automation architecture, performance engineering, and artificial intelligence. Based in **Istanbul, Türkiye**, I focus on bridging traditional software engineering rigor with modern LLM & RAG verification.
+I am a Software Engineer, QA Architect, and AI Evaluation Specialist with **18+ years of experience** spanning software development, test automation architecture, performance engineering, and artificial intelligence. Based in **Istanbul, Türkiye**, I focus on bridging traditional software engineering rigor with modern LLM & RAG verification.
 
-- 🔭 **Current Focus:** Architecting end-to-end evaluation pipelines for clinical and commercial AI agents (hallucination detection, red teaming, deterministic guardrails) and building HealthTech MVPs.
-- 🏢 **Venture:** Co-Founder & CTO at **NeurAIzon Sağlık Teknolojileri A.Ş.**, delivering rapid HealthTech solutions and medical AI safety audits.
-- 🎯 **Core Philosophy:** Clean, modular architectures, shift-left verification, and treating quality as a core engineering discipline rather than an afterthought.
+- 🔭 **Current Focus:** Scaling **TeleWeCure** to market while architecting end-to-end evaluation pipelines for clinical and commercial AI agents (hallucination detection, red teaming, deterministic guardrails).
+- 🧠 **Academic Background:** M.Sc. in IS/IT (University of Tehran) with thesis research on Deep Learning Decision Support Systems for Alzheimer's Disease.
+- 🎯 **Core Philosophy:** Clean, modular architectures, shift-left verification, and treating quality and clinical safety as foundational engineering disciplines.
 
 ---
 
@@ -61,10 +74,10 @@ I am a Software Engineer, Quality Engineering Leader and AI Evaluation Specialis
 
 | Domain | Key Practices & Tooling |
 | :--- | :--- |
+| **HealthTech & AI Systems** | Telerehabilitation platforms (`TeleWeCure`), clinical AI companions (`Dana`), and compliant digital health workflows. |
 | **LLM & RAG Verification** | Groundedness & faithfulness scoring, structured output validation (`Pydantic v2`), adversarial red teaming (`Promptfoo`, `DeepEval`), and data drift monitoring (`Evidently AI`). |
 | **Test Framework Design** | Scalable POM & API test architectures in Python (`pytest`, `pytest-xdist`) and TypeScript (`Playwright`), seamlessly integrated into CI/CD pipelines. |
 | **Performance Engineering** | Load/stress profiling (`k6`), Core Web Vitals optimization (`Lighthouse`, `Chrome DevTools`), and bottleneck diagnostics. |
-| **HealthTech & AI Systems** | Clinical triage assistants, telerehabilitation architectures, and compliant healthcare software workflows. |
 
 ---
 
@@ -83,7 +96,8 @@ I am a Software Engineer, Quality Engineering Leader and AI Evaluation Specialis
 
 ### 🤝 Let's Connect
 
-I'm open to **Staff/Principal SDET**, **QA Architect**, and **AI/LLM Evaluation** leadership opportunities (remote B2B or relocation), as well as strategic partnerships in HealthTech and AI quality engineering.
+I'm always open to connecting with fellow **HealthTech founders**, **investors/partners**, and **engineering leaders** in AI evaluation and quality architecture.
 
+- 🌐 Explore our platform at [telewecure.com](https://telewecure.com/)
 - 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/mehdimojaradi/)
-- 💻 Explore my repositories right here on [GitHub](https://github.com/mehdimojaradi)
+- 💻 Check out my open-source work right here on [GitHub](https://github.com/mehdimojaradi)
