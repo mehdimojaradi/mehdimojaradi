@@ -1,16 +1,90 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi there, I'm Mehdi Mojaradi 👋</h1>
+  <h3>Staff/Principal SDET • QA Architect • AI/LLM Evaluation Engineer</h3>
+  <p><em>Building resilient software systems and trustworthy AI through automated verification.</em></p>
 
-<!--
-**mehdimojaradi/mehdimojaradi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p>
+    <a href="https://www.linkedin.com/in/mehdimojaradi/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/mehdimojaradi" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <!-- Replace with your actual portfolio/company website or email -->
+    <a href="mailto:m.mojaradi@gmailc.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+I am a Quality Engineering Leader and AI Evaluation Specialist with **18+ years of experience** spanning software development, test automation architecture, performance engineering, and artificial intelligence. Based in **Istanbul, Türkiye**, I focus on bridging traditional software engineering rigor with modern LLM & RAG verification.
+
+- 🔭 **Current Focus:** Architecting end-to-end evaluation pipelines for clinical and commercial AI agents (hallucination detection, red teaming, deterministic guardrails) and building HealthTech MVPs.
+- 🏢 **Venture:** Co-Founder & CTO at **NeurAIzon Sağlık Teknolojileri A.Ş.**, delivering rapid HealthTech solutions and medical AI safety audits.
+- 🧠 **Background:** M.Sc. in Information Technology Management (University of Tehran) with thesis research on Deep Learning Decision Support Systems for Alzheimer's Disease.
+- 🎯 **Core Philosophy:** Clean, modular architectures, shift-left verification, and treating quality as a core engineering discipline rather than an afterthought.
+
+---
+
+### 🛠️ Tech Stack & Core Competencies
+
+#### 🤖 AI / LLM Evaluation & Data Quality
+![Python](https://img.shields.io/badge/Python_3.12+-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Promptfoo](https://img.shields.io/badge/Promptfoo-2B2B2B?style=flat-square)
+![DeepEval](https://img.shields.io/badge/DeepEval-4A154B?style=flat-square)
+![Evidently AI](https://img.shields.io/badge/Evidently_AI-ED1C24?style=flat-square)
+![Pandera](https://img.shields.io/badge/Pandera-150458?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+#### 🧪 Test Automation & Architecture
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+#### ⚡ Performance & DevOps
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Google_Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+---
+
+### 📌 Featured Focus Areas
+
+| Domain | Key Practices & Tooling |
+| :--- | :--- |
+| **LLM & RAG Verification** | Groundedness & faithfulness scoring, structured output validation (`Pydantic v2`), adversarial red teaming (`Promptfoo`, `DeepEval`), and data drift monitoring (`Evidently AI`). |
+| **Test Framework Design** | Scalable POM & API test architectures in Python (`pytest`, `pytest-xdist`) and TypeScript (`Playwright`), seamlessly integrated into CI/CD pipelines. |
+| **Performance Engineering** | Load/stress profiling (`k6`), Core Web Vitals optimization (`Lighthouse`, `Chrome DevTools`), and bottleneck diagnostics. |
+| **HealthTech & AI Systems** | Clinical triage assistants, telerehabilitation architectures, and compliant healthcare software workflows. |
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=mehdimojaradi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Mehdi's GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdimojaradi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mehdimojaradi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🤝 Let's Connect
+
+I'm open to **Staff/Principal SDET**, **QA Architect**, and **AI/LLM Evaluation** leadership opportunities (remote B2B or relocation), as well as strategic partnerships in HealthTech and AI quality engineering.
+
+- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/mehdimojaradi/)
+- 💻 Explore my repositories right here on [GitHub](https://github.com/mehdimojaradi)
