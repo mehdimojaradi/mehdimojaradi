@@ -28,7 +28,7 @@ As **Co-Founder & Tech Advisor**, I am leading the technical architecture, AI en
 
 - 🏥 **The Mission:** Empowering patients living with physical disabilities or chronic pain (including stroke, brain injury, and MS recovery) to access continuous, affordable rehabilitation care from home.
 - 🤖 **AI Care Companion (*Dana*):** Architecting conversational AI workflows and clinical guardrails for **Dana**, providing regular check-ins, personalized exercise guidance, and continuous patient support alongside licensed therapists.
-- 🛡️ **Safety & Quality First:** Enforcing strict LLM evaluation pipelines, hallucination prevention, and resilient health-data architecture under **NeurAIzon Sağlık Teknolojileri A.Ş.**
+- 🛡️ **Safety & Quality First:** Enforcing strict LLM evaluation pipelines, hallucination prevention, and resilient health-data architecture.
 
 ---
 
