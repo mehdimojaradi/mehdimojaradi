@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Mehdi 👋</h1>
-  <h3>Software Enginner • Staff/Principal SDET • QA Architect • AI/LLM Evaluation Engineer</h3>
+  <h3>Software Engineer • Staff/Principal SDET • QA Architect • AI/LLM Evaluation Engineer</h3>
   <p><em>Building resilient software systems and trustworthy AI through automated verification.</em></p>
 
   <p>
