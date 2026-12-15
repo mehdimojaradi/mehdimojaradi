@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Hi there, I'm Mehdi Mojaradi 👋</h1>
-  <h3>Staff/Principal SDET • QA Architect • AI/LLM Evaluation Engineer</h3>
+  <h1>Hi there, I'm Mehdi 👋</h1>
+  <h3>Software Enginner • Staff/Principal SDET • QA Architect • AI/LLM Evaluation Engineer</h3>
   <p><em>Building resilient software systems and trustworthy AI through automated verification.</em></p>
 
   <p>
@@ -21,11 +21,10 @@
 
 ### 👨‍💻 About Me
 
-I am a Quality Engineering Leader and AI Evaluation Specialist with **18+ years of experience** spanning software development, test automation architecture, performance engineering, and artificial intelligence. Based in **Istanbul, Türkiye**, I focus on bridging traditional software engineering rigor with modern LLM & RAG verification.
+I am a Software Engineer, Quality Engineering Leader and AI Evaluation Specialist with **18+ years of experience** spanning software development, test automation architecture, performance engineering, and artificial intelligence. Based in **Istanbul, Türkiye**, I focus on bridging traditional software engineering rigor with modern LLM & RAG verification.
 
 - 🔭 **Current Focus:** Architecting end-to-end evaluation pipelines for clinical and commercial AI agents (hallucination detection, red teaming, deterministic guardrails) and building HealthTech MVPs.
 - 🏢 **Venture:** Co-Founder & CTO at **NeurAIzon Sağlık Teknolojileri A.Ş.**, delivering rapid HealthTech solutions and medical AI safety audits.
-- 🧠 **Background:** M.Sc. in Information Technology Management (University of Tehran) with thesis research on Deep Learning Decision Support Systems for Alzheimer's Disease.
 - 🎯 **Core Philosophy:** Clean, modular architectures, shift-left verification, and treating quality as a core engineering discipline rather than an afterthought.
 
 ---
