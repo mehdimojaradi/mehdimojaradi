@@ -37,7 +37,7 @@ As **Co-Founder & Tech Advisor**, I am leading the technical architecture, AI en
 I am a Software Engineer, QA Architect, and AI Evaluation Specialist with **18+ years of experience** spanning software development, test automation architecture, performance engineering, and artificial intelligence. Based in **Istanbul, Türkiye**, I focus on bridging traditional software engineering rigor with modern LLM & RAG verification.
 
 - 🔭 **Current Focus:** Scaling **TeleWeCure** to market while architecting end-to-end evaluation pipelines for clinical and commercial AI agents (hallucination detection, red teaming, deterministic guardrails).
-- 🧠 **Academic Background:** M.Sc. in IS/IT (University of Tehran) with thesis research on Deep Learning Decision Support Systems for Alzheimer's Disease.
+- 🧠 **Academic Background:** M.Sc. in IS/IT (University of Tehran) with thesis research on development of a DSS for Alzheimer's disease using deep learning.
 - 🎯 **Core Philosophy:** Clean, modular architectures, shift-left verification, and treating quality and clinical safety as foundational engineering disciplines.
 
 ---
