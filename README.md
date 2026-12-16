@@ -21,7 +21,7 @@
 </div>
 
 ---
-### Featured Project
+### Open Source
 
 - **[Tespect](https://github.com/mehdimojaradi/tespect)** (*Test* + *Spec* + *Respect*) — A state-driven Software Testing Life Cycle (STLC) agent framework inspired by Matt Pocock's wayfinder that eliminates requirement ambiguity (**Fog**) through enforced Quality Gates (`G1`–`G3`) and persistent Markdown decision maps before a single line of test code is written.
 ---
