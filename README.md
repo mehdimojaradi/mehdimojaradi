@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Mehdi 👋</h1>
-  <h3>Co-Founder & Tech Advisor @ TeleWeCure • Staff/Principal SDET • AI/LLM Evaluation Engineer</h3>
+  <h3>Co-Founder & Tech Advisor @ TeleWeCure • Software Engineer • QA Architect</h3>
   <p><em>Building resilient software systems, trustworthy clinical AI, and accessible digital health solutions.</em></p>
 
   <p>
