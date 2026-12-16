@@ -19,32 +19,34 @@
     </a>
   </p>
 </div>
-
 ---
+### Featured Project
 
-### 🚀 Currently Building: [TeleWeCure](https://telewecure.com/)
+- **[Tespect](https://github.com/mehdimojaradi/tespect)** (*Test* + *Spec* + *Respect*) — A state-driven Software Testing Life Cycle (STLC) agent framework inspired by Matt Pocock's wayfinder that eliminates requirement ambiguity (**Fog**) through enforced Quality Gates (`G1`–`G3`) and persistent Markdown decision maps before a single line of test code is written.
+---
+### Currently Building: [TeleWeCure](https://telewecure.com/)
 
 As **Co-Founder & Tech Advisor**, I am leading the technical architecture, AI engineering, and go-to-market readiness for **[TeleWeCure](https://telewecure.com/)**—an AI-assisted telerehabilitation platform bringing personalized, clinician-guided physical therapy directly into patients' homes.
 
-- 🏥 **The Mission:** Empowering patients living with physical disabilities or chronic pain (including stroke, brain injury, and MS recovery) to access continuous, affordable rehabilitation care from home.
-- 🤖 **AI Care Companion (*Dana*):** Architecting conversational AI workflows and clinical guardrails for **Dana**, providing regular check-ins, personalized exercise guidance, and continuous patient support alongside licensed therapists.
-- 🛡️ **Safety & Quality First:** Enforcing strict LLM evaluation pipelines, hallucination prevention, and resilient health-data architecture.
+- **The Mission:** Empowering patients living with physical disabilities or chronic pain (including stroke, brain injury, and MS recovery) to access continuous, affordable rehabilitation care from home.
+- **AI Care Companion (*Dana*):** Architecting conversational AI workflows and clinical guardrails for **Dana**, providing regular check-ins, personalized exercise guidance, and continuous patient support alongside licensed therapists.
+- **Safety & Quality First:** Enforcing strict LLM evaluation pipelines, hallucination prevention, and resilient health-data architecture.
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
 I am a Software Engineer, QA Architect, and AI Evaluation Specialist with **18+ years of experience** spanning software development, test automation architecture, performance engineering, and artificial intelligence. Based in **Istanbul, Türkiye**, I focus on bridging traditional software engineering rigor with modern LLM & RAG verification.
 
-- 🔭 **Current Focus:** Scaling **TeleWeCure** to market while architecting end-to-end evaluation pipelines for clinical and commercial AI agents (hallucination detection, red teaming, deterministic guardrails).
-- 🧠 **Academic Background:** M.Sc. in IS/IT (University of Tehran) with thesis research on development of a DSS for Alzheimer's disease diagnosis using deep learning.
-- 🎯 **Core Philosophy:** Clean, modular architectures, shift-left verification, and treating quality and clinical safety as foundational engineering disciplines.
+- **Current Focus:** Scaling **TeleWeCure** to market while architecting end-to-end evaluation pipelines for clinical and commercial AI agents (hallucination detection, red teaming, deterministic guardrails).
+- **Academic Background:** M.Sc. in IS/IT (University of Tehran) with thesis research on development of a DSS for Alzheimer's disease diagnosis using deep learning.
+- **Core Philosophy:** Clean, modular architectures, shift-left verification, and treating quality and clinical safety as foundational engineering disciplines.
 
 ---
 
-### 🛠️ Tech Stack & Core Competencies
+### Tech Stack & Core Competencies
 
-#### 🤖 AI / LLM Evaluation & Data Quality
+#### AI / LLM Evaluation & Data Quality
 ![Python](https://img.shields.io/badge/Python_3.12+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![Promptfoo](https://img.shields.io/badge/Promptfoo-2B2B2B?style=flat-square)
@@ -53,7 +55,7 @@ I am a Software Engineer, QA Architect, and AI Evaluation Specialist with **18+ 
 ![Pandera](https://img.shields.io/badge/Pandera-150458?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-#### 🧪 Test Automation & Architecture
+#### Test Automation & Architecture
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -70,7 +72,7 @@ I am a Software Engineer, QA Architect, and AI Evaluation Specialist with **18+ 
 
 ---
 
-### 📌 Featured Focus Areas
+### Featured Focus Areas
 
 | Domain | Key Practices & Tooling |
 | :--- | :--- |
@@ -81,7 +83,7 @@ I am a Software Engineer, QA Architect, and AI Evaluation Specialist with **18+ 
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=mehdimojaradi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Mehdi's GitHub Stats" />
@@ -94,10 +96,10 @@ I am a Software Engineer, QA Architect, and AI Evaluation Specialist with **18+ 
 
 ---
 
-### 🤝 Let's Connect
+### Let's Connect
 
 I'm always open to connecting with fellow **HealthTech founders**, **investors/partners**, and **engineering leaders** in AI evaluation and quality architecture.
 
-- 🌐 Explore our platform at [telewecure.com](https://telewecure.com/)
-- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/mehdimojaradi/)
-- 💻 Check out my open-source work right here on [GitHub](https://github.com/mehdimojaradi)
+- Explore our platform at [telewecure.com](https://telewecure.com/)
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/mehdimojaradi/)
+- Check out my open-source work right here on [GitHub](https://github.com/mehdimojaradi)
