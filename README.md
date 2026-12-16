@@ -19,6 +19,7 @@
     </a>
   </p>
 </div>
+
 ---
 ### Featured Project
 
